@@ -1,1 +1,17 @@
 /* Add CSS Styling */
+button{
+    margin: 5px;
+}
+
+.first-button{
+    background-color: black;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.second-button{
+    background-color: yellow;
+    font-family: sans-serif;
+    font-size: 15px;
+}

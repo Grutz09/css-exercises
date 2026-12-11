@@ -1,1 +1,35 @@
 /* Add CSS Styling */
+.one{
+    font-size: 20px;
+    font-family: sans-serif;
+    background-color: red;
+    margin: 10px;
+}
+
+#id-two{
+    color: blue;
+    font-size: 60px;
+    margin: 20px;
+}
+
+.cooler-class{
+    font-size: 40px;
+    font-family: sans-serif;
+    background-color: red;
+    width: 100%;
+    margin: 10px;
+}
+
+#another-id{
+    font-size: 40px;
+    font-weight: bold;
+    background-color: green;
+    margin: 10px;
+}
+
+.class-five{
+    font-size: 20px;
+    font-family: sans-serif;
+    background-color: red;
+    margin: 10px;
+}
